@@ -175,6 +175,12 @@ figs/fig4_speed_compare.png,41025,7b510d9202f0dc8bab4de960d4fffa8169212b3c8bc581
 figs/fig5_public_benchmark.png,42698,47682510f22a633d8121106ec3895111d3ecb5f8754ceb69daac72e076f8e8ba,figs,Gitee duckf--the-playful-duck / 论文图
 figs/fig6_v1_v2_curves.png,60911,eac76e3c33bb2a61596bf7ffbeccf3fd4755dfd320a773947e31c91a907e3e26,figs,Gitee duckf--the-playful-duck / 论文图
 figs/fig7_checkpoint_decay.png,81054,b74cd5e82596a24973c047913e2258d6bf838ad8ee20e4d46d5bfff404292f28,figs,Gitee duckf--the-playful-duck / 论文图
+isaac_sim_rl/build_duck_care_isaac.py,11740,73f7a079516aaa668ba3376ec6d18181bcf445ec368c0c688f9c10a0bdf93fc4,isaac_sim_rl,本轮封装新增（总索引 / 指标 / 建议 / 清单）
+isaac_sim_rl/isaac_batch.sh,2744,27a582765f9bc648674b90d5f1d66bd6843ed34a9e0e22aa0db6387c010c34aa,isaac_sim_rl,本轮封装新增（总索引 / 指标 / 建议 / 清单）
+isaac_sim_rl/make_promo.py,9807,fc5475e84788505bd605db255c0aa824fdc914ba0e572b363f1c365b691517c0,isaac_sim_rl,本轮封装新增（总索引 / 指标 / 建议 / 清单）
+isaac_sim_rl/README.md,1339,fa6bbc2d5135ed737a89e695d1e6ef5e705f40bf4c482db92af9f069c84a294b,isaac_sim_rl,本轮封装新增（总索引 / 指标 / 建议 / 清单）
+isaac_sim_rl/run_isaac_policy_video.py,17307,62708524293d4a41eac12954c53a2f1ac0e5dd018a302b0dbbd17d90b1796f1f,isaac_sim_rl,本轮封装新增（总索引 / 指标 / 建议 / 清单）
+isaac_sim_rl/summary.json,14006,20e15bc6517121556b8562678b8754fb82b5860b872e87db1f0eb79eb997279d,isaac_sim_rl,本轮封装新增（总索引 / 指标 / 建议 / 清单）
 LICENSE,11358,cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30,[模块根],本轮封装新增（总索引 / 指标 / 建议 / 清单）
 METRICS.md,11060,f96d19594954af4d0564c32254970e8831966ca9fe0f6693424a5fce3e3a3886,[模块根],本轮封装新增（总索引 / 指标 / 建议 / 清单）
 paper-agent/build_paper.py,40153,8a45062aa3a75147b42826383c9c7f19b92314fdd24bf60f9f2b3df2670e3687,paper-agent,本机 paper-agent 知识库与写作脚本
